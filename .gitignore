@@ -19,7 +19,7 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files — NEVER commit secrets
+# env files - never commit secrets
 .env
 .env*.local
 .env.production
@@ -34,52 +34,16 @@ server.log
 *.log
 tests/results/*.log
 
-# uploads & tooling artifacts
-upload/
-tool-results/
-download/
-agent-ctx/
-
 # db (dev database, not for git)
 db/*.db
 db/*.db-journal
 db/*.db-wal
 db/*.db-shm
 
-# VCS
-.svn/
-
-# Claude
-.claude/
-CLAUDE.md
-.kilocode/
-.prompts/
-.windsurf/
-.cursor/
-_IDX/
-
-# Example documents
-SPEC.md
-TODO.md
-**/archive/**
-
-# cron
-crontab
-.cron/
+# build-time generated / environment-specific
+next-env.d.ts
+tsconfig.tsbuildinfo
 
 # temp
 tmp/
 temp/
-
-# sandbox scaffold (not part of DeviceHub)
-examples/
-tests/python-runtime-*.sh
-tests/database-runtime-build.sh
-.zscripts/
-
-# build-time generated / environment-specific
-next-env.d.ts
-tsconfig.tsbuildinfo
-Caddyfile
-skills/
-worklog.md
